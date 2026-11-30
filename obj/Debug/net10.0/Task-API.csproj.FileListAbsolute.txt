@@ -176,3 +176,4 @@ C:\ASP.NET CORE\Task-API\Task-API\obj\Debug\net10.0\Task-API.genruntimeconfig.ca
 C:\ASP.NET CORE\Task-API\Task-API\obj\Debug\net10.0\ref\Task-API.dll
 C:\ASP.NET CORE\Task-API\Task-API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\ASP.NET CORE\Task-API\Task-API\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Debug\net10.0\Task-API.sourcelink.json

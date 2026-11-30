@@ -6,8 +6,9 @@ by editing this MSBuild file. In order to learn more about this please visit htt
 <Project>
   <PropertyGroup>
     <TimeStampOfAssociatedLegacyPublishXmlFile />
-    <History>True|2026-11-26T12:09:27.9327640Z||;</History>
+    <History>False|2026-11-30T12:28:09.5897221Z||;True|2026-11-26T17:39:27.9327640+05:30||;</History>
     <LastFailureDetails />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAuMZQtne7I0iQWRFnFRUwsQAAAAACAAAAAAAQZgAAAAEAACAAAABpvo7O49IQ0sEES1ceCHjpgOEAkSOQjD2Vk+8SI+qpuQAAAAAOgAAAAAIAACAAAABZtkcjz3xA8EaaJre1/1Ogj5HSDsjwK9s0yBw3T8U8TiAAAABhhZWCSE5bgaU1CJJA8Jnr42cFfTAAWWMeaB/WvsibH0AAAACvs7yRVyCMbRLgNmIs6RrjBcRX8dTs8UrLdx3NNBKsTCFEHzoKdFDrcW5UYhYYJIAXmb5aE0l99v41KUWi5rpU</EncryptedPassword>
   </PropertyGroup>
   <ItemGroup>
     <AzureDBConnectionStrings Include="REDACTED" />
