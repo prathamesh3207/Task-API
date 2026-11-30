@@ -6,6 +6,9 @@ C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Task-API.runtim
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Task-API.pdb
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Azure.Core.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Azure.Identity.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Azure.Monitor.OpenTelemetry.Exporter.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.ApplicationInsights.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.ApplicationInsights.AspNetCore.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.Bcl.AsyncInterfaces.dll
@@ -28,6 +31,15 @@ C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.Ident
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.IdentityModel.Tokens.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.OpenApi.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Microsoft.SqlServer.Server.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.Api.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.Extensions.Hosting.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.Instrumentation.AspNetCore.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.Instrumentation.Http.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.Instrumentation.SqlClient.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.PersistentStorage.Abstractions.dll
+C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\OpenTelemetry.PersistentStorage.FileSystem.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Scalar.AspNetCore.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Serilog.dll
 C:\ASP.NET CORE\Task-API\Task-API\obj\Release\net10.0\PubTmp\Out\Serilog.AspNetCore.dll
